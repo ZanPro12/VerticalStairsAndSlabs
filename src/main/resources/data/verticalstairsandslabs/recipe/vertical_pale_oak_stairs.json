@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BB ",
+    "B  "
+  ],
+  "key": {
+    "B": "minecraft:pale_oak_planks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_pale_oak_stairs",
+    "count": 4
+  }
+}

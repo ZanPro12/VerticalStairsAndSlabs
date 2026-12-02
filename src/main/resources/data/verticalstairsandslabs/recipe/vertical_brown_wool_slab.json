@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:brown_wool"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_brown_wool_slab",
+    "count": 6
+  }
+}

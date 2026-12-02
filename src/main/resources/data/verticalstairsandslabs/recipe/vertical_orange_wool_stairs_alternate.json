@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    " BB",
+    "  B"
+  ],
+  "key": {
+    "B": "minecraft:orange_wool"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_orange_wool_stairs",
+    "count": 4
+  }
+}

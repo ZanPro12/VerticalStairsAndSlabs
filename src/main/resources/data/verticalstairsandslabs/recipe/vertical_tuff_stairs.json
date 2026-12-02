@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BB ",
+    "B  "
+  ],
+  "key": {
+    "B": "minecraft:tuff"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_tuff_stairs",
+    "count": 4
+  }
+}

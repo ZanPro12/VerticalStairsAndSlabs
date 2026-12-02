@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "verticalstairsandslabs:vertical_black_wool_stairs",
+    "verticalstairsandslabs:vertical_blue_wool_stairs",
+    "verticalstairsandslabs:vertical_brown_wool_stairs",
+    "verticalstairsandslabs:vertical_cyan_wool_stairs",
+    "verticalstairsandslabs:vertical_gray_wool_stairs",
+    "verticalstairsandslabs:vertical_green_wool_stairs",
+    "verticalstairsandslabs:vertical_light_blue_wool_stairs",
+    "verticalstairsandslabs:vertical_light_gray_wool_stairs",
+    "verticalstairsandslabs:vertical_lime_wool_stairs",
+    "verticalstairsandslabs:vertical_magenta_wool_stairs",
+    "verticalstairsandslabs:vertical_orange_wool_stairs",
+    "verticalstairsandslabs:vertical_pink_wool_stairs",
+    "verticalstairsandslabs:vertical_purple_wool_stairs",
+    "verticalstairsandslabs:vertical_red_wool_stairs",
+    "verticalstairsandslabs:vertical_white_wool_stairs",
+    "verticalstairsandslabs:vertical_yellow_wool_stairs"
+  ]
+}

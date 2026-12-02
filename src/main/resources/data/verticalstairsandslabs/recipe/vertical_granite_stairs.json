@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BB ",
+    "B  "
+  ],
+  "key": {
+    "B": "minecraft:granite"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_granite_stairs",
+    "count": 4
+  }
+}

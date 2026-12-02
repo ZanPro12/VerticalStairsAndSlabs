@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BB ",
+    "B  "
+  ],
+  "key": {
+    "B": "minecraft:polished_andesite"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_polished_andesite_stairs",
+    "count": 4
+  }
+}

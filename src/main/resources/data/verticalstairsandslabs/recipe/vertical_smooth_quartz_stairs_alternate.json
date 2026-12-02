@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    " BB",
+    "  B"
+  ],
+  "key": {
+    "B": "minecraft:smooth_quartz"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_smooth_quartz_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:bamboo_planks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_bamboo_slab",
+    "count": 6
+  }
+}

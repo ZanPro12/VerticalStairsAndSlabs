@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_cobblestone_slab",
+    "count": 6
+  }
+}

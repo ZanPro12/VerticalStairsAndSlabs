@@ -1,0 +1,8 @@
+{
+  "parent": "verticalstairsandslabs:block/template_vertical_stairs_right_inner_left",
+  "textures": {
+    "top": "minecraft:block/blackstone",
+    "bottom": "minecraft:block/blackstone",
+    "side": "minecraft:block/blackstone"
+  }
+}

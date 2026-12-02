@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    " BB",
+    "  B"
+  ],
+  "key": {
+    "B": "minecraft:prismarine_bricks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_prismarine_brick_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:red_nether_bricks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_red_nether_brick_slab",
+    "count": 6
+  }
+}

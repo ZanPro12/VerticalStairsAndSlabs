@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:crimson_planks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_crimson_slab",
+    "count": 6
+  }
+}

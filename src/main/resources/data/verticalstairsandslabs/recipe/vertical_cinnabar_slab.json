@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:cinnabar"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_cinnabar_slab",
+    "count": 6
+  }
+}

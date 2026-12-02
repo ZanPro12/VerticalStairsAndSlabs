@@ -1,0 +1,82 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "double": "false",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_black_concrete_slab"
+      }
+    },
+    {
+      "when": {
+        "double": "false",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_black_concrete_slab",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "double": "false",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_black_concrete_slab",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "double": "false",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_black_concrete_slab",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "double": "true",
+        "facing": "north"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_black_concrete_slab_double"
+      }
+    },
+    {
+      "when": {
+        "double": "true",
+        "facing": "east"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_black_concrete_slab_double",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "double": "true",
+        "facing": "south"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_black_concrete_slab_double",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "double": "true",
+        "facing": "west"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_black_concrete_slab_double",
+        "y": 270
+      }
+    }
+  ]
+}

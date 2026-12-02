@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:cherry_planks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_cherry_slab",
+    "count": 6
+  }
+}

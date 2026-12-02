@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:mossy_stone_bricks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_mossy_stone_brick_slab",
+    "count": 6
+  }
+}

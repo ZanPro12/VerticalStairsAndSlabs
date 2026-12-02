@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BB ",
+    "B  "
+  ],
+  "key": {
+    "B": "minecraft:jungle_planks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_jungle_stairs",
+    "count": 4
+  }
+}

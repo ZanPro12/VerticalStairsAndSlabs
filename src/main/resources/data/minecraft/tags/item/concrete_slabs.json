@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "verticalstairsandslabs:vertical_black_concrete_slab",
+    "verticalstairsandslabs:vertical_blue_concrete_slab",
+    "verticalstairsandslabs:vertical_brown_concrete_slab",
+    "verticalstairsandslabs:vertical_cyan_concrete_slab",
+    "verticalstairsandslabs:vertical_gray_concrete_slab",
+    "verticalstairsandslabs:vertical_green_concrete_slab",
+    "verticalstairsandslabs:vertical_light_blue_concrete_slab",
+    "verticalstairsandslabs:vertical_light_gray_concrete_slab",
+    "verticalstairsandslabs:vertical_lime_concrete_slab",
+    "verticalstairsandslabs:vertical_magenta_concrete_slab",
+    "verticalstairsandslabs:vertical_orange_concrete_slab",
+    "verticalstairsandslabs:vertical_pink_concrete_slab",
+    "verticalstairsandslabs:vertical_purple_concrete_slab",
+    "verticalstairsandslabs:vertical_red_concrete_slab",
+    "verticalstairsandslabs:vertical_white_concrete_slab",
+    "verticalstairsandslabs:vertical_yellow_concrete_slab"
+  ]
+}

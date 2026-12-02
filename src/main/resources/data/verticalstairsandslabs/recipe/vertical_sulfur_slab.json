@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:sulfur"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_sulfur_slab",
+    "count": 6
+  }
+}

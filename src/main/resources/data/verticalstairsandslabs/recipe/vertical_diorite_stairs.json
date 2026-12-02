@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BB ",
+    "B  "
+  ],
+  "key": {
+    "B": "minecraft:diorite"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_diorite_stairs",
+    "count": 4
+  }
+}

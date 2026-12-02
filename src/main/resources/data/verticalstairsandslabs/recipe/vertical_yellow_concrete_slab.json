@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:yellow_concrete"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_yellow_concrete_slab",
+    "count": 6
+  }
+}

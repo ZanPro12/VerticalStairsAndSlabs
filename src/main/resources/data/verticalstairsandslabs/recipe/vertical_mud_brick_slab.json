@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:mud_bricks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_mud_brick_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    " BB",
+    "  B"
+  ],
+  "key": {
+    "B": "minecraft:purpur_block"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_purpur_stairs",
+    "count": 4
+  }
+}

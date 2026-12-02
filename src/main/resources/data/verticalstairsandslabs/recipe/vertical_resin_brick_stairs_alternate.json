@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    " BB",
+    "  B"
+  ],
+  "key": {
+    "B": "minecraft:resin_bricks"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_resin_brick_stairs",
+    "count": 4
+  }
+}

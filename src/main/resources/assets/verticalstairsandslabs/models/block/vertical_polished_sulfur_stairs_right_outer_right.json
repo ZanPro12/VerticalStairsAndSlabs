@@ -1,0 +1,8 @@
+{
+  "parent": "verticalstairsandslabs:block/template_vertical_stairs_right_outer_right",
+  "textures": {
+    "top": "minecraft:block/polished_sulfur",
+    "bottom": "minecraft:block/polished_sulfur",
+    "side": "minecraft:block/polished_sulfur"
+  }
+}

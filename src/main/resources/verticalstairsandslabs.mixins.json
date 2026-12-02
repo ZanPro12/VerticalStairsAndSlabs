@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.zanpro.verticalstairsandslabs.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["StairBlockMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

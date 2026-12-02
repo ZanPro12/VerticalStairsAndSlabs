@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": "minecraft:exposed_cut_copper"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_exposed_cut_copper_slab",
+    "count": 6
+  }
+}

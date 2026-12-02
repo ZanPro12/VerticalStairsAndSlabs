@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "verticalstairsandslabs:vertical_oak_stairs",
+    "verticalstairsandslabs:vertical_spruce_stairs",
+    "verticalstairsandslabs:vertical_birch_stairs",
+    "verticalstairsandslabs:vertical_jungle_stairs",
+    "verticalstairsandslabs:vertical_acacia_stairs",
+    "verticalstairsandslabs:vertical_dark_oak_stairs",
+    "verticalstairsandslabs:vertical_mangrove_stairs",
+    "verticalstairsandslabs:vertical_cherry_stairs",
+    "verticalstairsandslabs:vertical_pale_oak_stairs",
+    "verticalstairsandslabs:vertical_poplar_stairs",
+    "verticalstairsandslabs:vertical_bamboo_stairs",
+    "verticalstairsandslabs:vertical_crimson_stairs",
+    "verticalstairsandslabs:vertical_warped_stairs"
+  ]
+}

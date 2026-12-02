@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "verticalstairsandslabs",
+  "version": "${version}",
+  "name": "Vertical Stairs and Slabs",
+  "description": "Adds separate vertical slab and vertical stair blocks for vanilla slab and stair materials.",
+  "authors": [
+    "ZanPro"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zanpro.verticalstairsandslabs.VerticalStairsAndSlabsMod"
+    ]
+  },
+  "mixins": ["verticalstairsandslabs.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}

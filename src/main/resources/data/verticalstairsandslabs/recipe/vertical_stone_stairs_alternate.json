@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    " BB",
+    "  B"
+  ],
+  "key": {
+    "B": "minecraft:stone"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_stone_stairs",
+    "count": 4
+  }
+}
