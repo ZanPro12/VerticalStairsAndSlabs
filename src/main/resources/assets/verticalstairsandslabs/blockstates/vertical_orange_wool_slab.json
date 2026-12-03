@@ -16,7 +16,8 @@
       },
       "apply": {
         "model": "verticalstairsandslabs:block/vertical_orange_wool_slab",
-        "y": 90
+        "y": 90,
+        "uvlock": true
       }
     },
     {
@@ -26,7 +27,8 @@
       },
       "apply": {
         "model": "verticalstairsandslabs:block/vertical_orange_wool_slab",
-        "y": 180
+        "y": 180,
+        "uvlock": true
       }
     },
     {
@@ -36,7 +38,8 @@
       },
       "apply": {
         "model": "verticalstairsandslabs:block/vertical_orange_wool_slab",
-        "y": 270
+        "y": 270,
+        "uvlock": true
       }
     },
     {
@@ -55,7 +58,8 @@
       },
       "apply": {
         "model": "verticalstairsandslabs:block/vertical_orange_wool_slab_double",
-        "y": 90
+        "y": 90,
+        "uvlock": true
       }
     },
     {
@@ -65,7 +69,8 @@
       },
       "apply": {
         "model": "verticalstairsandslabs:block/vertical_orange_wool_slab_double",
-        "y": 180
+        "y": 180,
+        "uvlock": true
       }
     },
     {
@@ -75,7 +80,8 @@
       },
       "apply": {
         "model": "verticalstairsandslabs:block/vertical_orange_wool_slab_double",
-        "y": 270
+        "y": 270,
+        "uvlock": true
       }
     }
   ]

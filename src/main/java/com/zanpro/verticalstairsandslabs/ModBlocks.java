@@ -1,6 +1,12 @@
 package com.zanpro.verticalstairsandslabs;
 
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.function.Function;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents.ModifyOutput;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -11,19 +17,68 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.state.BlockBehaviour;
-
-import java.util.ArrayList;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.function.Function;
+import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 
 public final class ModBlocks {
     public static final Map<String, Block> VERTICAL_SLABS = new LinkedHashMap<>();
     public static final Map<String, Block> VERTICAL_STAIRS = new LinkedHashMap<>();
-
     private static final List<Block> CREATIVE_TAB_BLOCKS = new ArrayList<>();
+
+    private ModBlocks() {
+    }
+
+    public static void initialize() {
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register((ModifyOutput)creativeTab -> {
+            for (Block block : CREATIVE_TAB_BLOCKS) {
+                creativeTab.accept(block.asItem());
+            }
+        });
+    }
+
+    private static Block vanillaBlock(String name) {
+        Block block = (Block)BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath("minecraft", name));
+        if (block != null && block != Blocks.AIR) {
+            return block;
+        } else {
+            throw new IllegalStateException("Missing vanilla block: minecraft:" + name);
+        }
+    }
+
+    private static void registerFamily(String baseName, Block sourceBlock, boolean hasStairs) {
+        Block slab = register("vertical_" + baseName + "_slab", VerticalSlabBlock::new, copiedSettings(sourceBlock), true);
+        VERTICAL_SLABS.put(baseName, slab);
+        CREATIVE_TAB_BLOCKS.add(slab);
+        if (hasStairs) {
+            Block stairs = register("vertical_" + baseName + "_stairs", VerticalStairsBlock::new, copiedSettings(sourceBlock), true);
+            VERTICAL_STAIRS.put(baseName, stairs);
+            CREATIVE_TAB_BLOCKS.add(stairs);
+        }
+    }
+
+    private static Properties copiedSettings(Block sourceBlock) {
+        return Properties.ofFullCopy(sourceBlock);
+    }
+
+    private static <T extends Block> T register(String name, Function<Properties, T> blockFactory, Properties settings, boolean shouldRegisterItem) {
+        ResourceKey<Block> blockKey = keyOfBlock(name);
+        T block = (T)blockFactory.apply(settings.setId(blockKey));
+        Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
+        if (shouldRegisterItem) {
+            ResourceKey<Item> itemKey = keyOfItem(name);
+            BlockItem blockItem = new BlockItem(block, new net.minecraft.world.item.Item.Properties().setId(itemKey).useBlockDescriptionPrefix());
+            Registry.register(BuiltInRegistries.ITEM, itemKey, blockItem);
+        }
+
+        return block;
+    }
+
+    private static ResourceKey<Block> keyOfBlock(String name) {
+        return ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("verticalstairsandslabs", name));
+    }
+
+    private static ResourceKey<Item> keyOfItem(String name) {
+        return ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath("verticalstairsandslabs", name));
+    }
 
     static {
         registerFamily("oak", Blocks.OAK_PLANKS, true);
@@ -94,7 +149,6 @@ public final class ModBlocks {
         registerFamily("waxed_exposed_cut_copper", vanillaBlock("waxed_exposed_cut_copper"), true);
         registerFamily("waxed_weathered_cut_copper", vanillaBlock("waxed_weathered_cut_copper"), true);
         registerFamily("waxed_oxidized_cut_copper", vanillaBlock("waxed_oxidized_cut_copper"), true);
-        // Additional vanilla stair/slab materials introduced in Minecraft 26.3.
         registerFamily("black_concrete", vanillaBlock("black_concrete"), true);
         registerFamily("black_wool", vanillaBlock("black_wool"), true);
         registerFamily("blue_concrete", vanillaBlock("blue_concrete"), true);
@@ -127,75 +181,5 @@ public final class ModBlocks {
         registerFamily("white_wool", vanillaBlock("white_wool"), true);
         registerFamily("yellow_concrete", vanillaBlock("yellow_concrete"), true);
         registerFamily("yellow_wool", vanillaBlock("yellow_wool"), true);
-    }
-
-    private ModBlocks() {
-    }
-
-    public static void initialize() {
-        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(creativeTab -> {
-            for (Block block : CREATIVE_TAB_BLOCKS) {
-                creativeTab.accept(block.asItem());
-            }
-        });
-    }
-
-    private static Block vanillaBlock(String name) {
-        Block block = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath("minecraft", name));
-        if (block == null || block == Blocks.AIR) {
-            throw new IllegalStateException("Missing vanilla block: minecraft:" + name);
-        }
-        return block;
-    }
-
-    private static void registerFamily(String baseName, Block sourceBlock, boolean hasStairs) {
-        Block slab = register(
-                "vertical_" + baseName + "_slab",
-                VerticalSlabBlock::new,
-                copiedSettings(sourceBlock),
-                true
-        );
-        VERTICAL_SLABS.put(baseName, slab);
-        CREATIVE_TAB_BLOCKS.add(slab);
-
-        if (hasStairs) {
-            Block stairs = register(
-                    "vertical_" + baseName + "_stairs",
-                    VerticalStairsBlock::new,
-                    copiedSettings(sourceBlock),
-                    true
-            );
-            VERTICAL_STAIRS.put(baseName, stairs);
-            CREATIVE_TAB_BLOCKS.add(stairs);
-        }
-    }
-
-    private static BlockBehaviour.Properties copiedSettings(Block sourceBlock) {
-        // Let the partial block shape hide water and adjoining faces, as vanilla
-        // stairs/slabs do. noOcclusion makes water render through solid faces.
-        return BlockBehaviour.Properties.ofFullCopy(sourceBlock);
-    }
-
-    private static <T extends Block> T register(String name, Function<BlockBehaviour.Properties, T> blockFactory, BlockBehaviour.Properties settings, boolean shouldRegisterItem) {
-        ResourceKey<Block> blockKey = keyOfBlock(name);
-        T block = blockFactory.apply(settings.setId(blockKey));
-
-        Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
-
-        if (shouldRegisterItem) {
-            ResourceKey<Item> itemKey = keyOfItem(name);
-            BlockItem blockItem = new BlockItem(block, new Item.Properties().setId(itemKey).useBlockDescriptionPrefix());
-            Registry.register(BuiltInRegistries.ITEM, itemKey, blockItem);
-        }
-
-        return block;
-    }
-
-    private static ResourceKey<Block> keyOfBlock(String name) {
-        return ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(VerticalStairsAndSlabsMod.MOD_ID, name));
-    }
-
-    private static ResourceKey<Item> keyOfItem(String name) {
-        return ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(VerticalStairsAndSlabsMod.MOD_ID, name));
     }
 }

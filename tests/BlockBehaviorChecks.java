@@ -36,7 +36,7 @@ public final class BlockBehaviorChecks {
         check(Arrays.stream(StairBlock.class.getDeclaredMethods()).anyMatch(m -> m.getName().contains("connectVerticalStairs")), "Mixin applied to actual vanilla class");
         connections();
         waterAndOcclusion();
-        System.out.println("PASS: " + checks + " assertions against Minecraft 26.3 + Fabric, including transformed StairBlock.");
+        System.out.println("PASS: " + checks + " assertions against Minecraft 26.4 + Fabric, including transformed StairBlock.");
     }
 
     private static void connections() throws Exception {
@@ -131,11 +131,11 @@ public final class BlockBehaviorChecks {
                 check(single.getFaceOcclusionShape(facing.getOpposite()).isEmpty(), "slab open face exposes water");
                 check(single.useShapeForLightOcclusion() && !doubleSlab.useShapeForLightOcclusion(), "vanilla slab lighting policy");
                 check(doubleSlab.isSolidRender() && volume(doubleSlab, world) == 1.0, "double slab is solid");
-                check(slab.canPlaceLiquid(null, world.level, POS, single, Fluids.WATER), "single slab accepts water");
-                check(!slab.canPlaceLiquid(null, world.level, POS, doubleSlab, Fluids.WATER), "double slab rejects bucket/flow water");
-                check(!slab.placeLiquid(world.level, POS, doubleSlab, Fluids.WATER.getSource(false)), "double slab cannot be filled");
-                check(!slab.canPlaceLiquid(null, world.level, POS, single, Fluids.LAVA), "slab rejects lava");
-                check(slab.placeLiquid(world.level, POS, single, Fluids.WATER.getSource(false)), "single slab becomes waterlogged");
+                check(slab.canPlaceLiquid(null, world.level, POS, single, Fluids.WATER.getSource()), "single slab accepts water");
+                check(!slab.canPlaceLiquid(null, world.level, POS, doubleSlab, Fluids.WATER.getSource()), "double slab rejects bucket/flow water");
+                check(!slab.placeLiquid(world.level, POS, doubleSlab, Fluids.WATER.getSource()), "double slab cannot be filled");
+                check(!slab.canPlaceLiquid(null, world.level, POS, single, Fluids.LAVA.getSource()), "slab rejects lava");
+                check(slab.placeLiquid(world.level, POS, single, Fluids.WATER.getSource()), "single slab becomes waterlogged");
                 BlockState wet = world.blocks.get(POS);
                 check(wet.getFluidState().is(Fluids.WATER) && wet.getFluidState().isSource(), "single slab retains vanilla source water");
                 check(single.getFluidState().isEmpty(), "dry slab has no source");
@@ -156,7 +156,7 @@ public final class BlockBehaviorChecks {
                 }
             }
             BlockState dry = block.defaultBlockState();
-            check(stairs.placeLiquid(world.level, POS, dry, Fluids.WATER.getSource(false)), "stairs accept water");
+            check(stairs.placeLiquid(world.level, POS, dry, Fluids.WATER.getSource()), "stairs accept water");
             BlockState wet = world.blocks.get(POS);
             check(wet.getFluidState().isSource(), "waterlogged stairs retain source");
             int before = world.ticks;

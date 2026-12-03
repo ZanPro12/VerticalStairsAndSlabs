@@ -8,7 +8,7 @@ public enum VerticalStairSide implements StringRepresentable {
 
     private final String name;
 
-    VerticalStairSide(String name) {
+    private VerticalStairSide(String name) {
         this.name = name;
     }
 

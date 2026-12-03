@@ -2,8 +2,39 @@
 
 > This feature is also part of [ZanPro's Enhanced Core](https://github.com/ZanPro12/ZanProsEnhancedCore). Don't install both.
 
-Fabric mod for Minecraft 26.3, version 1.1.1. Adds 100 vertical slab blocks and
-97 vertical stair blocks. See BLOCK_LIST.md for every block ID.
+Fabric mod for **Minecraft 26.4** (this branch is built against **26.4-pre-3**), version **1.3.0+26.4-pre3**.
+Adds 100 vertical slab blocks and 97 vertical stair blocks. See BLOCK_LIST.md for every block ID.
+The `main` branch has the older 26.3 source (1.1.1).
+
+## 26.4 port (1.3.0+26.4-pre3)
+
+- Updated to Minecraft 26.4-pre-3, Fabric Loader 0.20.1, Fabric API 0.168.1+26.4.
+  One jar loads on 26.4 pre-releases, release candidates, 26.4 and 26.4.x.
+- 26.4 API changes: `FlowingFluid#getSource()` lost its boolean argument, and
+  `canPlaceLiquid` now takes a `FluidState`. Updated to match vanilla 26.4 slabs/stairs.
+- This branch also brings the standalone mod up to the 1.2.3 behavior
+  (previously only in ZanPro's Enhanced Core): see the next section.
+- `tests/BlockBehaviorChecks.java` updated for the 26.4 fluid API. All 17,748
+  assertions pass on 26.4-pre-3.
+
+## Placement and texture changes (1.1.2 - 1.2.3)
+
+- **Textures line up:** every rotated blockstate entry has `"uvlock": true`, so grain
+  and seams stay world-aligned on east/south/west-facing blocks, like vanilla stairs.
+- **Straight by default:** a normally placed vertical stair continues the line you're
+  building. It copies facing and side from a vertical stair directly below/above
+  (the column always wins), else from one beside it in the same row. It does not
+  form corners with other vertical stairs.
+- **Corners on purpose:** aim at the very corner of the clicked face to place a
+  corner-capable stair (block state `corners=true`). It forms inner/outer corners
+  with other vertical stairs.
+- **Joins with regular stairs always work:** arch and U-frame corners between regular
+  and vertical stairs still form, in either build order.
+- Blocks saved by older versions (no `corners` property) keep the old automatic
+  corner behavior.
+
+Note: the source for these changes was recovered by decompiling ZanPro's Enhanced Core
+1.1.3, so it has no code comments.
 
 ## Water and stair-connection fixes (1.1.1)
 
@@ -58,10 +89,9 @@ Fabric mod for Minecraft 26.3, version 1.1.1. Adds 100 vertical slab blocks and
 
 ## Build
 
-Use Java 25, Fabric Loader
-0.19.5 or newer and the Fabric API for Minecraft 26.3. The included wrapper
-automatically downloads Gradle 9.6.0 and verifies its official SHA-256 checksum.
-The build uses Fabric Loom 1.17.21.
+Use Java 25, Fabric Loader 0.20.0 or newer and the Fabric API for Minecraft 26.4.
+The included wrapper automatically downloads Gradle 9.9.2 and verifies its official
+SHA-256 checksum. The build uses Fabric Loom 1.19.7.
 
 If Gradle picks the wrong JDK, set `org.gradle.java.home=C:/Program Files/Java/jdk-25.0.3`
 in `%USERPROFILE%\.gradle\gradle.properties` (not in the project).
@@ -76,11 +106,16 @@ push and uploads the jar as an artifact.
 The first build needs internet access to download Gradle and the dependencies.
 
 The output mod is build/libs/VerticalStairsAndSlabs.jar.
-Install on both the client and server with the Fabric API for Minecraft 26.3.
+Install on both the client and server with the Fabric API for Minecraft 26.4.
 
 ## Validation
 
-The updated Java sources passed direct Java 25 compilation against the official
+**26.4-pre-3 (this branch):** the same 17,748 assertions pass against Minecraft
+26.4-pre-3 + Fabric Loader 0.20.1 with the 1.2.3 code, and a 26.4-pre-3 dedicated
+server starts with every mixin applied and all recipes, loot tables and tags loaded
+without errors. All 3,510 rotated blockstate entries have `"uvlock": true`.
+
+**26.3 (1.1.1):** The updated Java sources passed direct Java 25 compilation against the official
 Minecraft 26.3 classes and Fabric API. A headless Fabric 0.19.5 run on Java 25.0.3
 passed 17,748 assertions using real Minecraft block classes and the applied
 StairBlock mixin. Tests cover mixed corners, rotations, top/bottom joins, removal,
