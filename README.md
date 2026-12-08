@@ -2,11 +2,11 @@
 
 > This feature is also part of [ZanPro's Enhanced Core](https://github.com/ZanPro12/ZanProsEnhancedCore). Don't install both.
 
-Fabric mod for **Minecraft 26.4** (this branch is built against **26.4-pre-3**), version **1.3.0+26.4-pre3**.
+Fabric mod for **Minecraft 26.4** (this branch is built against the **26.4** release), version **1.3.0**.
 Adds 100 vertical slab blocks and 97 vertical stair blocks. See BLOCK_LIST.md for every block ID.
 The `main` branch has the older 26.3 source (1.1.1).
 
-## 26.4 port (1.3.0+26.4-pre3)
+## 26.4 port (1.3.0)
 
 - Updated to Minecraft 26.4-pre-3, Fabric Loader 0.20.1, Fabric API 0.168.1+26.4.
   One jar loads on 26.4 pre-releases, release candidates, 26.4 and 26.4.x.
