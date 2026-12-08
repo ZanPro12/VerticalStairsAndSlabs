@@ -141,6 +141,12 @@ public final class ModBlocks {
         registerFamily("sulfur", Blocks.SULFUR, true);
         registerFamily("polished_sulfur", Blocks.POLISHED_SULFUR, true);
         registerFamily("sulfur_brick", Blocks.SULFUR_BRICKS, true);
+        // Added in Minecraft 26.4
+        registerFamily("calcite", Blocks.CALCITE, true);
+        registerFamily("polished_calcite", Blocks.POLISHED_CALCITE, true);
+        registerFamily("polished_calcite_brick", Blocks.POLISHED_CALCITE_BRICKS, true);
+        registerFamily("packed_ice_brick", Blocks.PACKED_ICE_BRICKS, true);
+        registerFamily("snow_brick", Blocks.SNOW_BRICKS, true);
         registerFamily("cut_copper", vanillaBlock("cut_copper"), true);
         registerFamily("exposed_cut_copper", vanillaBlock("exposed_cut_copper"), true);
         registerFamily("weathered_cut_copper", vanillaBlock("weathered_cut_copper"), true);

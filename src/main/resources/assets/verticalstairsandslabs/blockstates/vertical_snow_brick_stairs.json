@@ -1,0 +1,464 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "side": "left",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "left",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_inner_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "left",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_inner_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "left",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_outer_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "left",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_outer_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "right",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "right",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_inner_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "right",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_inner_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "right",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_outer_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "side": "right",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_outer_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "left",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "left",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_inner_left",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "left",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_inner_right",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "left",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_outer_left",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "left",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_outer_right",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "right",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "right",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_inner_left",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "right",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_inner_right",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "right",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_outer_left",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "side": "right",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_outer_right",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "left",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "left",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_inner_left",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "left",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_inner_right",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "left",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_outer_left",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "left",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_outer_right",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "right",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "right",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_inner_left",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "right",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_inner_right",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "right",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_outer_left",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "side": "right",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_outer_right",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "left",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "left",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_inner_left",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "left",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_inner_right",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "left",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_outer_left",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "left",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_outer_right",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "right",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "right",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_inner_left",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "right",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_inner_right",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "right",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_outer_left",
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "side": "right",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "verticalstairsandslabs:block/vertical_snow_brick_stairs_right_outer_right",
+        "y": 270,
+        "uvlock": true
+      }
+    }
+  ]
+}

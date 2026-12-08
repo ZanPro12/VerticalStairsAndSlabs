@@ -1,6 +1,6 @@
 # Included Blocks
 
-Minecraft 26.3: 100 vertical slabs and 97 vertical stairs.
+Minecraft 26.4: 105 vertical slabs and 102 vertical stairs.
 
 ## Slabs
 
@@ -64,6 +64,11 @@ Minecraft 26.3: 100 vertical slabs and 97 vertical stairs.
 - Vertical Sulfur Slab (`verticalstairsandslabs:vertical_sulfur_slab`)
 - Vertical Polished Sulfur Slab (`verticalstairsandslabs:vertical_polished_sulfur_slab`)
 - Vertical Sulfur Brick Slab (`verticalstairsandslabs:vertical_sulfur_brick_slab`)
+- Vertical Calcite Slab (`verticalstairsandslabs:vertical_calcite_slab`)
+- Vertical Polished Calcite Slab (`verticalstairsandslabs:vertical_polished_calcite_slab`)
+- Vertical Polished Calcite Brick Slab (`verticalstairsandslabs:vertical_polished_calcite_brick_slab`)
+- Vertical Packed Ice Brick Slab (`verticalstairsandslabs:vertical_packed_ice_brick_slab`)
+- Vertical Snow Brick Slab (`verticalstairsandslabs:vertical_snow_brick_slab`)
 - Vertical Cut Copper Slab (`verticalstairsandslabs:vertical_cut_copper_slab`)
 - Vertical Exposed Cut Copper Slab (`verticalstairsandslabs:vertical_exposed_cut_copper_slab`)
 - Vertical Weathered Cut Copper Slab (`verticalstairsandslabs:vertical_weathered_cut_copper_slab`)
@@ -164,6 +169,11 @@ Minecraft 26.3: 100 vertical slabs and 97 vertical stairs.
 - Vertical Sulfur Stairs (`verticalstairsandslabs:vertical_sulfur_stairs`)
 - Vertical Polished Sulfur Stairs (`verticalstairsandslabs:vertical_polished_sulfur_stairs`)
 - Vertical Sulfur Brick Stairs (`verticalstairsandslabs:vertical_sulfur_brick_stairs`)
+- Vertical Calcite Stairs (`verticalstairsandslabs:vertical_calcite_stairs`)
+- Vertical Polished Calcite Stairs (`verticalstairsandslabs:vertical_polished_calcite_stairs`)
+- Vertical Polished Calcite Brick Stairs (`verticalstairsandslabs:vertical_polished_calcite_brick_stairs`)
+- Vertical Packed Ice Brick Stairs (`verticalstairsandslabs:vertical_packed_ice_brick_stairs`)
+- Vertical Snow Brick Stairs (`verticalstairsandslabs:vertical_snow_brick_stairs`)
 - Vertical Cut Copper Stairs (`verticalstairsandslabs:vertical_cut_copper_stairs`)
 - Vertical Exposed Cut Copper Stairs (`verticalstairsandslabs:vertical_exposed_cut_copper_stairs`)
 - Vertical Weathered Cut Copper Stairs (`verticalstairsandslabs:vertical_weathered_cut_copper_stairs`)

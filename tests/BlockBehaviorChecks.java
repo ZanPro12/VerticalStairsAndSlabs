@@ -32,7 +32,7 @@ public final class BlockBehaviorChecks {
         }
         vanillaShape = StairBlock.class.getDeclaredMethod("getStairsShape", BlockState.class, BlockGetter.class, BlockPos.class);
         vanillaShape.setAccessible(true);
-        check(ModBlocks.VERTICAL_STAIRS.size() == 97 && ModBlocks.VERTICAL_SLABS.size() == 100, "197 registered blocks");
+        check(ModBlocks.VERTICAL_STAIRS.size() == 102 && ModBlocks.VERTICAL_SLABS.size() == 105, "207 registered blocks");
         check(Arrays.stream(StairBlock.class.getDeclaredMethods()).anyMatch(m -> m.getName().contains("connectVerticalStairs")), "Mixin applied to actual vanilla class");
         connections();
         waterAndOcclusion();

@@ -3,7 +3,7 @@
 > This feature is also part of [ZanPro's Enhanced Core](https://github.com/ZanPro12/ZanProsEnhancedCore). Don't install both.
 
 Fabric mod for **Minecraft 26.4** (this branch is built against the **26.4** release), version **1.3.0**.
-Adds 100 vertical slab blocks and 97 vertical stair blocks. See BLOCK_LIST.md for every block ID.
+Adds 105 vertical slab blocks and 102 vertical stair blocks. See BLOCK_LIST.md for every block ID.
 The `main` branch has the older 26.3 source (1.1.1).
 
 ## 26.4 port (1.3.0)
@@ -12,6 +12,9 @@ The `main` branch has the older 26.3 source (1.1.1).
   One jar loads on 26.4 pre-releases, release candidates, 26.4 and 26.4.x.
 - 26.4 API changes: `FlowingFluid#getSource()` lost its boolean argument, and
   `canPlaceLiquid` now takes a `FluidState`. Updated to match vanilla 26.4 slabs/stairs.
+- **New 26.4 blocks:** vertical slabs and stairs for calcite, polished calcite, polished
+  calcite brick, packed ice brick and snow brick (10 new blocks, crafted the same way as
+  the others). Snow brick is mined with a shovel, the rest with a pickaxe, like vanilla.
 - This branch also brings the standalone mod up to the 1.2.3 behavior
   (previously only in ZanPro's Enhanced Core): see the next section.
 - `tests/BlockBehaviorChecks.java` updated for the 26.4 fluid API. All 17,748
@@ -110,10 +113,11 @@ Install on both the client and server with the Fabric API for Minecraft 26.4.
 
 ## Validation
 
-**26.4-pre-3 (this branch):** the same 17,748 assertions pass against Minecraft
-26.4-pre-3 + Fabric Loader 0.20.1 with the 1.2.3 code, and a 26.4-pre-3 dedicated
-server starts with every mixin applied and all recipes, loot tables and tags loaded
-without errors. All 3,510 rotated blockstate entries have `"uvlock": true`.
+**26.4 (this branch):** the block checks pass against the Minecraft 26.4 release +
+Fabric Loader 0.20.1 with the 1.2.3 code and the 10 new 26.4 blocks (18,623 assertions;
+17,748 before the new blocks). A 26.4 dedicated server starts with every mixin applied and
+all recipes, loot tables and tags loaded without errors. All 3,690 rotated blockstate
+entries have `"uvlock": true`.
 
 **26.3 (1.1.1):** The updated Java sources passed direct Java 25 compilation against the official
 Minecraft 26.3 classes and Fabric API. A headless Fabric 0.19.5 run on Java 25.0.3

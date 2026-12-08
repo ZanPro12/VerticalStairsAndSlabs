@@ -1,0 +1,8 @@
+{
+  "parent": "verticalstairsandslabs:block/template_vertical_stairs_inner_left",
+  "textures": {
+    "top": "minecraft:block/calcite",
+    "bottom": "minecraft:block/calcite",
+    "side": "minecraft:block/calcite"
+  }
+}

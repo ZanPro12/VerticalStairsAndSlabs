@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    " BB",
+    "  B"
+  ],
+  "key": {
+    "B": "minecraft:polished_calcite"
+  },
+  "result": {
+    "id": "verticalstairsandslabs:vertical_polished_calcite_stairs",
+    "count": 4
+  }
+}
